@@ -1,0 +1,49 @@
+﻿@{
+    ViewData["Title"] = "Todos";
+}
+@model List<Todo>
+
+<div class="text-center">
+    <h1>Todos</h1>
+    <br />
+
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Title</th>
+                <th>Description</th>
+                <th>DueDate</th>
+                <th>Priority</th>
+                <th>IsCompleted</th>
+                <th>CreatedDate</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @{
+                foreach (var todo in Model)
+                {
+                    <tr>
+                        <td>@todo.Id</td>
+                        <td>@todo.Title</td>
+                        <td>@todo.Description</td>
+                        <td>@todo.DueDate</td>
+                        <td>@todo.Priority</td>
+                        <td>@todo.IsCompleted</td>
+                        <td>@todo.CreatedDate</td>
+                        <td>
+                            <a asp-action="AddEditTodo" asp-controller="Todo" asp-route-id="@todo.Id" class="btn btn-primary"></a>
+                            <a asp-action="DeleteTodo" asp-controller="Todo" asp-route-id="@todo.Id" class="btn btn-danger";></a>
+                        </td>
+                    </tr>
+                }
+            }
+        </tbody>
+    </table>
+</div>
+
+<div class="text-center">
+    <a asp-controller="Todo" asp-action="AddEditTodo" class="btn btn-primary">Add Todo</a>
+</div>
+
+                

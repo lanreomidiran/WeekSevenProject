@@ -1,7 +1,12 @@
+using Microsoft.EntityFrameworkCore;
+using WeekSevenProject.Data;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
+builder.Services.AddDbContext<TodoDbContext>(options =>
+    options.UseInMemoryDatabase("MyWeekSevenProjectApp"));
 
 var app = builder.Build();
 

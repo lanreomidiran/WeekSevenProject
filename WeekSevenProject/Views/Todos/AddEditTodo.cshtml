@@ -1,0 +1,30 @@
+﻿@{
+    ViewData["Title"] = "Add/Edit Todo";
+}
+
+@model WeekSevenProject.Models.Todo
+
+<div class="text-center">
+    <h1>Add/Edit Todo</h1>
+</div>
+
+<form asp-action="AddEditTodoSubmit" asp-controller="todo">
+    <label class="mt-4">Id</label>
+    <input asp-for="Id" type="text" class="form-control" placeholder="Id will be auto generated" readonly />
+
+    <label class="mt-4">Title</label>
+    <input asp-for="Title" type="text" class="form-control" placeholder="Enter title" />
+    
+    <label class="mt-4">Description</label>
+    <input asp-for="Description" type="text" class="form-control" placeholder="Enter Description" />
+    <label class="mt-4">DueDate</label>
+    <input asp-for="DueDate" type="text" class="form-control" placeholder="Enter DueDate" />
+    <label class="mt-4">Priority</label>
+    <input asp-for="Priority" type="text" class="form-control" placeholder="Enter priority" />
+    <label class="mt-4">IsCompleted</label>
+    <input asp-for="IsCompleted" type="text" class="form-control" placeholder="Enter IsCompleted" />
+    <label class="mt-4">CreatedDate</label>
+    <input asp-for="CreatedDate" type="text" class="form-control" placeholder="Enter CreatedDate" />
+
+    <button type="submit" class="btn btn-primary mt-4">Save</button>
+</form>
