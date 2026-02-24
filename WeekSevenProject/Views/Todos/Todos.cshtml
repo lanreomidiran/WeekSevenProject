@@ -32,8 +32,8 @@
                         <td>@todo.IsCompleted</td>
                         <td>@todo.CreatedDate</td>
                         <td>
-                            <a asp-action="AddEditTodo" asp-controller="Todo" asp-route-id="@todo.Id" class="btn btn-primary"></a>
-                            <a asp-action="DeleteTodo" asp-controller="Todo" asp-route-id="@todo.Id" class="btn btn-danger";></a>
+                            <a asp-action="AddEditTodo" asp-controller="Todos" asp-route-id="@todo.Id" class="btn btn-primary"></a>
+                            <a asp-action="DeleteTodo" asp-controller="Todos" asp-route-id="@todo.Id" class="btn btn-danger";></a>
                         </td>
                     </tr>
                 }

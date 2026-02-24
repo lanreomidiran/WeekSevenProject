@@ -3,48 +3,44 @@
   "WorkspaceRootPath": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|c:\\users\\hp\\onedrive\\desktop\\weeksevenproject\\weeksevenproject\\controllers\\todoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|solutionrelative:weeksevenproject\\controllers\\todoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|c:\\users\\hp\\onedrive\\desktop\\weeksevenproject\\weeksevenproject\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|solutionrelative:weeksevenproject\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|c:\\users\\hp\\onedrive\\desktop\\weeksevenproject\\weeksevenproject\\models\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|solutionrelative:weeksevenproject\\models\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|c:\\users\\hp\\onedrive\\desktop\\weeksevenproject\\weeksevenproject\\models\\todo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|solutionrelative:weeksevenproject\\models\\todo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|c:\\users\\hp\\onedrive\\desktop\\weeksevenproject\\weeksevenproject\\views\\todos\\todos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|solutionrelative:weeksevenproject\\views\\todos\\todos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|c:\\users\\hp\\onedrive\\desktop\\weeksevenproject\\weeksevenproject\\views\\todos\\addedittodo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|solutionrelative:weeksevenproject\\views\\todos\\addedittodo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|c:\\users\\hp\\onedrive\\desktop\\weeksevenproject\\weeksevenproject\\data\\tododbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|solutionrelative:weeksevenproject\\data\\tododbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|c:\\users\\hp\\onedrive\\desktop\\weeksevenproject\\weeksevenproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|solutionrelative:weeksevenproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|c:\\users\\hp\\onedrive\\desktop\\weeksevenproject\\weeksevenproject\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|solutionrelative:weeksevenproject\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|c:\\users\\hp\\onedrive\\desktop\\weeksevenproject\\weeksevenproject\\controllers\\todocontoller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|solutionrelative:weeksevenproject\\controllers\\todocontoller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|c:\\users\\hp\\onedrive\\desktop\\weeksevenproject\\weeksevenproject\\controllers\\todoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|solutionrelative:weeksevenproject\\controllers\\todoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|c:\\users\\hp\\onedrive\\desktop\\weeksevenproject\\weeksevenproject\\views\\todos\\addedittodo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|solutionrelative:weeksevenproject\\views\\todos\\addedittodo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|c:\\users\\hp\\onedrive\\desktop\\weeksevenproject\\weeksevenproject\\views\\todos\\todos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|solutionrelative:weeksevenproject\\views\\todos\\todos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|c:\\users\\hp\\onedrive\\desktop\\weeksevenproject\\weeksevenproject\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|solutionrelative:weeksevenproject\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|c:\\users\\hp\\onedrive\\desktop\\weeksevenproject\\weeksevenproject\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|solutionrelative:weeksevenproject\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|c:\\users\\hp\\onedrive\\desktop\\weeksevenproject\\weeksevenproject\\models\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|solutionrelative:weeksevenproject\\models\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|c:\\users\\hp\\onedrive\\desktop\\weeksevenproject\\weeksevenproject\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|solutionrelative:weeksevenproject\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|c:\\users\\hp\\onedrive\\desktop\\weeksevenproject\\weeksevenproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|solutionrelative:weeksevenproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EF7D9F70-587F-1768-2DA5-DA0502F87F07}|WeekSevenProject\\WeekSevenProject.csproj|c:\\users\\hp\\onedrive\\desktop\\weeksevenproject\\weeksevenproject\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
@@ -78,85 +74,31 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Todo.cs",
-              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Models\\Todo.cs",
-              "RelativeDocumentMoniker": "WeekSevenProject\\Models\\Todo.cs",
-              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Models\\Todo.cs",
-              "RelativeToolTip": "WeekSevenProject\\Models\\Todo.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T08:41:19.674Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "TodoItem.cs",
-              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Models\\TodoItem.cs",
-              "RelativeDocumentMoniker": "WeekSevenProject\\Models\\TodoItem.cs",
-              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Models\\TodoItem.cs",
-              "RelativeToolTip": "WeekSevenProject\\Models\\TodoItem.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-17T12:28:49.054Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Data\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "WeekSevenProject\\Data\\AppDbContext.cs",
-              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Data\\AppDbContext.cs",
-              "RelativeToolTip": "WeekSevenProject\\Data\\AppDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-17T15:10:19.139Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "TodosController.cs",
-              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Controllers\\TodosController.cs",
-              "RelativeDocumentMoniker": "WeekSevenProject\\Controllers\\TodosController.cs",
-              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Controllers\\TodosController.cs",
-              "RelativeToolTip": "WeekSevenProject\\Controllers\\TodosController.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAAABoAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T08:52:36.601Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "Todos.cshtml",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Views\\Todos\\Todos.cshtml",
               "RelativeDocumentMoniker": "WeekSevenProject\\Views\\Todos\\Todos.cshtml",
               "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Views\\Todos\\Todos.cshtml",
               "RelativeToolTip": "WeekSevenProject\\Views\\Todos\\Todos.cshtml",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAAwCoAAAAGAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-02-19T09:14:04.181Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-19T09:14:04.181Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 4,
               "Title": "AddEditTodo.cshtml",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Views\\Todos\\AddEditTodo.cshtml",
               "RelativeDocumentMoniker": "WeekSevenProject\\Views\\Todos\\AddEditTodo.cshtml",
               "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Views\\Todos\\AddEditTodo.cshtml",
               "RelativeToolTip": "WeekSevenProject\\Views\\Todos\\AddEditTodo.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAcAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-02-19T10:03:59.219Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-19T10:03:59.219Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 1,
               "Title": "TodoDbContext.cs",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Data\\TodoDbContext.cs",
               "RelativeDocumentMoniker": "WeekSevenProject\\Data\\TodoDbContext.cs",
@@ -169,7 +111,80 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Todo.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Models\\Todo.cs",
+              "RelativeDocumentMoniker": "WeekSevenProject\\Models\\Todo.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Models\\Todo.cs",
+              "RelativeToolTip": "WeekSevenProject\\Models\\Todo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T08:41:19.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "WeekSevenProject\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "WeekSevenProject\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T15:10:19.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WeekSevenProject\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WeekSevenProject\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAABQAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-19T09:26:19.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TodosController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Controllers\\TodosController.cs",
+              "RelativeDocumentMoniker": "WeekSevenProject\\Controllers\\TodosController.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Controllers\\TodosController.cs",
+              "RelativeToolTip": "WeekSevenProject\\Controllers\\TodosController.cs",
+              "ViewState": "AgIAABoAAAAAAABASkHyvyoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T08:52:36.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WeekSevenProject\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WeekSevenProject\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T12:48:13.148Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 7,
+              "Title": "TodoItem.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Models\\TodoItem.cs",
+              "RelativeDocumentMoniker": "WeekSevenProject\\Models\\TodoItem.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Models\\TodoItem.cs",
+              "RelativeToolTip": "WeekSevenProject\\Models\\TodoItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T12:28:49.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Program.cs",
               "RelativeDocumentMoniker": "WeekSevenProject\\Program.cs",
@@ -177,38 +192,11 @@
               "RelativeToolTip": "WeekSevenProject\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T12:12:57.142Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-19T12:12:57.142Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "TodoContoller.cs",
-              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Controllers\\TodoContoller.cs",
-              "RelativeDocumentMoniker": "WeekSevenProject\\Controllers\\TodoContoller.cs",
-              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Controllers\\TodoContoller.cs",
-              "RelativeToolTip": "WeekSevenProject\\Controllers\\TodoContoller.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAAAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-17T13:58:27.493Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "WeekSevenProject\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "WeekSevenProject\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-17T12:48:13.148Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 10,
               "Title": "site.css",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\wwwroot\\css\\site.css",
               "RelativeDocumentMoniker": "WeekSevenProject\\wwwroot\\css\\site.css",
@@ -216,25 +204,11 @@
               "RelativeToolTip": "WeekSevenProject\\wwwroot\\css\\site.css",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-02-19T14:52:26.794Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-19T14:52:26.794Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "WeekSevenProject\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "WeekSevenProject\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-02-19T09:26:19.717Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 12,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\appsettings.json",
               "RelativeDocumentMoniker": "WeekSevenProject\\appsettings.json",
@@ -242,12 +216,11 @@
               "RelativeToolTip": "WeekSevenProject\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-02-17T13:37:00.269Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-17T13:37:00.269Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 11,
               "Title": "appsettings.Development.json",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\appsettings.Development.json",
               "RelativeDocumentMoniker": "WeekSevenProject\\appsettings.Development.json",
@@ -255,12 +228,11 @@
               "RelativeToolTip": "WeekSevenProject\\appsettings.Development.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-02-17T13:37:16.932Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-17T13:37:16.932Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 13,
               "Title": "TodoService.cs",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Services\\TodoService.cs",
               "RelativeDocumentMoniker": "WeekSevenProject\\Services\\TodoService.cs",
@@ -268,12 +240,11 @@
               "RelativeToolTip": "WeekSevenProject\\Services\\TodoService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-17T15:09:41.576Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-17T15:09:41.576Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 14,
               "Title": "ITodoService.cs",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\WeekSevenProject\\WeekSevenProject\\Contracts\\ITodoService.cs",
               "RelativeDocumentMoniker": "WeekSevenProject\\Contracts\\ITodoService.cs",
@@ -281,8 +252,7 @@
               "RelativeToolTip": "WeekSevenProject\\Contracts\\ITodoService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-17T15:08:54.168Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-17T15:08:54.168Z"
             }
           ]
         }
